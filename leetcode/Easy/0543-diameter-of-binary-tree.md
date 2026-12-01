@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy  
 **Tags:** Tree, Depth-First Search, Binary Tree, DP on Trees  
-**URL:** [LeetCode](https://leetcode.com/problems/diameter-of-binary-tree/submissions/2202015373/)
+**URL:** [LeetCode](https://leetcode.com/problems/diameter-of-binary-tree/)
 
 ---
 
@@ -12,4 +12,4 @@
 
 ```
 
-> Submitted on 2026-11-23
+> Submitted on 2026-12-01
