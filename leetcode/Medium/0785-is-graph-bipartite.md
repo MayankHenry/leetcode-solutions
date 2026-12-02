@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium  
 **Tags:** Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Graph Coloring, Bipartite Graph  
-**URL:** [LeetCode](https://leetcode.com/problems/is-graph-bipartite/)
+**URL:** [LeetCode](https://leetcode.com/problems/is-graph-bipartite/submissions/2207682883/)
 
 ---
 
