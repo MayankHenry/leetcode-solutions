@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium  
 **Tags:** Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting  
-**URL:** [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/submissions/2207625458/?envType=daily-question&envId=2026-12-02)
+**URL:** [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/submissions/2207625579/?envType=daily-question&envId=2026-12-02)
 
 ---
 
