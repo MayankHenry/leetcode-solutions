@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium  
 **Tags:** Array, Breadth-First Search, Matrix  
-**URL:** [LeetCode](https://leetcode.com/problems/rotting-oranges/submissions/2207696970/)
+**URL:** [LeetCode](https://leetcode.com/problems/rotting-oranges/)
 
 ---
 
