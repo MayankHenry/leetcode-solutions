@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium  
 **Tags:** String, Dynamic Programming, Greedy  
-**URL:** [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/?envType=daily-question&envId=2026-12-07)
+**URL:** [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/submissions/2211530504/?envType=daily-question&envId=2026-12-07)
 
 ---
 
