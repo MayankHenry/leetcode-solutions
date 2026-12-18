@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard  
 **Tags:** Array, Dynamic Programming, Prefix Sum, Li Chao Tree  
-**URL:** [LeetCode](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/description/?envType=daily-question&envId=2026-12-18)
+**URL:** [LeetCode](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/submissions/2219545599/?envType=daily-question&envId=2026-12-18)
 
 ---
 
