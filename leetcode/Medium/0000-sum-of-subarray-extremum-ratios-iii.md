@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium  
 **Tags:** N/A  
-**URL:** [LeetCode](https://leetcode.com/contest/weekly-contest-533/problems/sum-of-subarray-extremum-ratios-iii/)
+**URL:** [LeetCode](https://leetcode.com/contest/weekly-contest-533/problems/sum-of-subarray-extremum-ratios-iii/submissions/2220925605/)
 
 ---
 
