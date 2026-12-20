@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium  
 **Tags:** N/A  
-**URL:** [LeetCode](https://leetcode.com/contest/weekly-contest-533/problems/count-good-arrays/)
+**URL:** [LeetCode](https://leetcode.com/contest/weekly-contest-533/problems/count-good-arrays/submissions/2220932146/)
 
 ---
 
