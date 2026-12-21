@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard  
 **Tags:** N/A  
-**URL:** [LeetCode](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/?envType=daily-question&envId=2026-12-21)
+**URL:** [LeetCode](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/submissions/2221810941/?envType=daily-question&envId=2026-12-21)
 
 ---
 
