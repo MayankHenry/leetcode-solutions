@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium  
 **Tags:** N/A  
-**URL:** [LeetCode](https://leetcode.com/problems/bulb-switcher/submissions/2224030896/?envType=daily-question&envId=2026-12-24)
+**URL:** [LeetCode](https://leetcode.com/problems/bulb-switcher/submissions/2224031717/?envType=daily-question&envId=2026-12-24)
 
 ---
 
